@@ -1,1 +1,4 @@
-<resources><string name="app_name">Discord Translate</string><string name="accessibility_description">Detecta texto visible en Discord para traducirlo al español al tocar la burbuja.</string></resources>
+<resources>
+    <string name="app_name">Discord Translate</string>
+    <string name="accessibility_description">Lee únicamente el texto visible en Discord para traducirlo al español cuando el usuario toca la burbuja.</string>
+</resources>
